@@ -16,5 +16,4 @@ brew install reidg44/tap/disk-cleanup
 
 Changes to `main` go through an approved pull request.
 
-- `aretheydown`: to release a new version, set `tag:` and `revision:` in the formula to the new tag and its commit, open a PR, and after it merges run `brew update && brew upgrade aretheydown`.
-- `disk-cleanup`: the formula is generated. Each disk-cleanup release opens a PR here with the new archive URLs and checksums. Don't edit it by hand.
+Both formulae are generated. Each release of `aretheydown` or `disk-cleanup` opens a PR here with the new archive URLs and checksums. Don't edit the formulae by hand.
