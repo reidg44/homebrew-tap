@@ -3,28 +3,28 @@
 class DiskCleanup < Formula
   desc "Find and reclaim disk space from caches, build artifacts, and other clutter"
   homepage "https://github.com/reidg44/disk-cleanup"
-  version "0.1.3"
+  version "0.1.4"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/reidg44/disk-cleanup/releases/download/v0.1.3/disk-cleanup-v0.1.3-aarch64-apple-darwin.tar.gz"
-      sha256 "90c9843dbe99456e86fa01f0a3eb548a71a499c58523d666a3d4809a3b924c22"
+      url "https://github.com/reidg44/disk-cleanup/releases/download/v0.1.4/disk-cleanup-v0.1.4-aarch64-apple-darwin.tar.gz"
+      sha256 "278f19b6c51921a6e0f2f07e1a2f6d370625398d6be2b9fa5ab6b4c7c8aeb212"
     end
     on_intel do
-      url "https://github.com/reidg44/disk-cleanup/releases/download/v0.1.3/disk-cleanup-v0.1.3-x86_64-apple-darwin.tar.gz"
-      sha256 "063d916378f99c1b33875653131abba018002b2b55eaf58992f955893237061c"
+      url "https://github.com/reidg44/disk-cleanup/releases/download/v0.1.4/disk-cleanup-v0.1.4-x86_64-apple-darwin.tar.gz"
+      sha256 "8002707b20d6b59e9a0bcce81f02a04389bd4f54a114049b2bf9d4ba11cb36d4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/reidg44/disk-cleanup/releases/download/v0.1.3/disk-cleanup-v0.1.3-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "1d55b5c26a5b325ff379814ae8d467506af5c0c2f9e3ad125292a1690b4af5e0"
+      url "https://github.com/reidg44/disk-cleanup/releases/download/v0.1.4/disk-cleanup-v0.1.4-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "f60db4341ebb622ee3cabd87e9cfc569371e27a489db09c7cf1ffd640da50101"
     end
     on_intel do
-      url "https://github.com/reidg44/disk-cleanup/releases/download/v0.1.3/disk-cleanup-v0.1.3-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "e4d76c746b14230a434a79dfa11d962003ef260e829682ea617f42f1b32a3111"
+      url "https://github.com/reidg44/disk-cleanup/releases/download/v0.1.4/disk-cleanup-v0.1.4-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "28a8936b60fee200fa447a7cb051db49af0050ec674ff93c9ecae94c2aa52900"
     end
   end
 
