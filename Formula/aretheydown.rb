@@ -3,28 +3,28 @@
 class Aretheydown < Formula
   desc "Terminal UI that shows whether GitHub, AWS, Azure, and more are down"
   homepage "https://github.com/reidg44/aretheydown"
-  version "0.3.1"
+  version "0.3.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/reidg44/aretheydown/releases/download/v0.3.1/aretheydown-v0.3.1-aarch64-apple-darwin.tar.gz"
-      sha256 "0ca287116b808e1fd1d8f246f8d3e6042d7d0081afc3099af7003181e8624128"
+      url "https://github.com/reidg44/aretheydown/releases/download/v0.3.2/aretheydown-v0.3.2-aarch64-apple-darwin.tar.gz"
+      sha256 "a4ef7c6b9c2d67670066931fea14fbf9ae6981784090db2d4f6263fde5bf9591"
     end
     on_intel do
-      url "https://github.com/reidg44/aretheydown/releases/download/v0.3.1/aretheydown-v0.3.1-x86_64-apple-darwin.tar.gz"
-      sha256 "0e05fa177d9eebb65e45a68cf3ba03bfb12e46216b49417fcb9177aca8159510"
+      url "https://github.com/reidg44/aretheydown/releases/download/v0.3.2/aretheydown-v0.3.2-x86_64-apple-darwin.tar.gz"
+      sha256 "5b1993d80b3cb6e3a1940256d552d23bc8c0258e0d5df720b0b5c8237c34c7f7"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/reidg44/aretheydown/releases/download/v0.3.1/aretheydown-v0.3.1-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "6412cae1feb3ea40d401df022e85ea4d6a381dbcaf1e0e717011c5d706701e98"
+      url "https://github.com/reidg44/aretheydown/releases/download/v0.3.2/aretheydown-v0.3.2-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "357b2b67deb132a0fc27aa5f3e7da7e11c4c2b599f95e7c19485bc5457ad82f3"
     end
     on_intel do
-      url "https://github.com/reidg44/aretheydown/releases/download/v0.3.1/aretheydown-v0.3.1-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "1d9791663229f43717c701d6a45115ed9068f323567503dc7f50cc77adb02490"
+      url "https://github.com/reidg44/aretheydown/releases/download/v0.3.2/aretheydown-v0.3.2-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "2ff371fd77f63dd90db1abb10353ba70c6318b87b889e3acf379640baf55a1b7"
     end
   end
 
